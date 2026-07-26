@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ValorantBoost - Profesyonel Boost Hizmeti</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">VALORANT<span>BOOST</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Ana Sayfa</a></li>
+                <li><a href="#services">Hizmetler</a></li>
+                <li><a href="#how">Nasıl Çalışır</a></li>
+                <li><a href="#order">Sipariş Ver</a></li>
+                <li><a href="#reviews">Yorumlar</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle">☰</button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1>Rütbeni <span class="highlight">Yükselt</span></h1>
+            <p>Profesyonel oyuncularla Valorant hesabını en yüksek sıralara taşı</p>
+            <div class="hero-buttons">
+                <a href="#order" class="btn btn-primary">Hemen Başla</a>
+                <a href="#services" class="btn btn-secondary">Hizmetleri Gör</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">5000+</span>
+                    <span class="stat-label">Tamamlanan Sipariş</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">99%</span>
+                    <span class="stat-label">Müşteri Memnuniyeti</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">Canlı Destek</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Boost <span class="highlight">Hizmetleri</span></h2>
+            <p class="section-subtitle">İhtiyacına uygun boost paketini seç</p>
+            <div class="services-grid">
+                <div class="service-card" data-price="150">
+                    <div class="card-badge">Popüler</div>
+                    <h3>Silver → Gold</h3>
+                    <div class="rank-icons">
+                        <span class="rank silver">S</span>
+                        <span class="arrow">→</span>
+                        <span class="rank gold">G</span>
+                    </div>
+                    <ul class="features">
+                        <li>✓ Hesap Güvenliği Garantisi</li>
+                        <li>✓ 7/24 Canlı Destek</li>
+                        <li>✓ Tahmini Süre: 3-5 Gün</li>
+                        <li>✓ VPN Koruması</li>
+                    </ul>
+                    <div class="price">₺150<span>/seviye</span></div>
+                    <button class="btn btn-primary order-btn" data-service="Silver → Gold" data-price="150">Sipariş Ver</button>
+                </div>
+
+                <div class="service-card featured" data-price="300">
+                    <div class="card-badge">En Çok Satan</div>
+                    <h3>Gold → Platinum</h3>
+                    <div class="rank-icons">
+                        <span class="rank gold">G</span>
+                        <span class="arrow">→</span>
+                        <span class="rank platinum">P</span>
+                    </div>
+                    <ul class="features">
+                        <li>✓ Hesap Güvenliği Garantisi</li>
+                        <li>✓ 7/24 Canlı Destek</li>
+                        <li>✓ Tahmini Süre: 5-8 Gün</li>
+                        <li>✓ VPN Koruması</li>
+                        <li>✓ Oyun İçi Görüşme</li>
+                    </ul>
+                    <div class="price">₺300<span>/seviye</span></div>
+                    <button class="btn btn-primary order-btn" data-service="Gold → Platinum" data-price="300">Sipariş Ver</button>
+                </div>
+
+                <div class="service-card" data-price="500">
+                    <div class="card-badge">Premium</div>
+                    <h3>Platinum → Diamond</h3>
+                    <div class="rank-icons">
+                        <span class="rank platinum">P</span>
+                        <span class="arrow">→</span>
+                        <span class="rank diamond">D</span>
+                    </div>
+                    <ul class="features">
+                        <li>✓ Hesap Güvenliği Garantisi</li>
+                        <li>✓ 7/24 Canlı Destek</li>
+                        <li>✓ Tahmini Süre: 7-12 Gün</li>
+                        <li>✓ VPN Koruması</li>
+                        <li>✓ Oyun İçi Görüşme</li>
+                        <li>✓ Öncelikli Destek</li>
+                    </ul>
+                    <div class="price">₺500<span>/seviye</span></div>
+                    <button class="btn btn-primary order-btn" data-service="Platinum → Diamond" data-price="500">Sipariş Ver</button>
+                </div>
+
+                <div class="service-card" data-price="750">
+                    <div class="card-badge">Elite</div>
+                    <h3>Diamond → Ascendant</h3>
+                    <div class="rank-icons">
+                        <span class="rank diamond">D</span>
+                        <span class="arrow">→</span>
+                        <span class="rank ascendant">A</span>
+                    </div>
+                    <ul class="features">
+                        <li>✓ Hesap Güvenliği Garantisi</li>
+                        <li>✓ 7/24 Canlı Destek</li>
+                        <li>✓ Tahmini Süre: 10-15 Gün</li>
+                        <li>✓ VPN Koruması</li>
+                        <li>✓ Oyun İçi Görüşme</li>
+                        <li>✓ Öncelikli Destek</li>
+                        <li>✓ Duo Boost Seçeneği</li>
+                    </ul>
+                    <div class="price">₺750<span>/seviye</span></div>
+                    <button class="btn btn-primary order-btn" data-service="Diamond → Ascendant" data-price="750">Sipariş Ver</button>
+                </div>
+
+                <div class="service-card" data-price="1500">
+                    <div class="card-badge">Ultimate</div>
+                    <h3>Ascendant → Immortal</h3>
+                    <div class="rank-icons">
+                        <span class="rank ascendant">A</span>
+                        <span class="arrow">→</span>
+                        <span class="rank immortal">I</span>
+                    </div>
+                    <ul class="features">
+                        <li>✓ Hesap Güvenliği Garantisi</li>
+                        <li>✓ 7/24 Canlı Destek</li>
+                        <li>✓ Tahmini Süre: 15-20 Gün</li>
+                        <li>✓ VPN Koruması</li>
+                        <li>✓ Oyun İçi Görüşme</li>
+                        <li>✓ Öncelikli Destek</li>
+                        <li>✓ Duo Boost Seçeneği</li>
+                        <li>✓ Özel Oyuncu Atama</li>
+                    </ul>
+                    <div class="price">₺1500<span>/seviye</span></div>
+                    <button class="btn btn-primary order-btn" data-service="Ascendant → Immortal" data-price="1500">Sipariş Ver</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how" class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">Nasıl <span class="highlight">Çalışır</span></h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <h3>Paketi Seç</h3>
+                    <p>İhtiyacına uygun boost paketini seç ve sipariş ver</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <h3>Ödeme Yap</h3>
+                    <p>Güvenli ödeme yöntemleriyle ödemeni tamamla</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <h3>Bilgileri Gönder</h3>
+                    <p>Hesap bilgilerini güvenli bir şekilde paylaş</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">04</div>
+                    <h3>Boost Başlasın</h3>
+                    <p>Profesyonel oyuncumuz hesabını yükselsin</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="order" class="order-section">
+        <div class="container">
+            <h2 class="section-title">Sipariş <span class="highlight">Ver</span></h2>
+            <div class="order-container">
+                <form id="orderForm" class="order-form">
+                    <h3>Sipariş Formu</h3>
+                    <div class="form-group">
+                        <label for="name">Ad Soyad</label>
+                        <input type="text" id="name" placeholder="Adınızı girin" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-posta</label>
+                        <input type="email" id="email" placeholder="E-posta adresinizi girin" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="discord">Discord Kullanıcı Adı</label>
+                        <input type="text" id="discord" placeholder="kullanıcı#0000" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Hizmet Seçin</label>
+                        <select id="service" required>
+                            <option value="">Hizmet seçin...</option>
+                            <option value="silver-gold">Silver → Gold (₺150/seviye)</option>
+                            <option value="gold-platinum">Gold → Platinum (₺300/seviye)</option>
+                            <option value="platinum-diamond">Platinum → Diamond (₺500/seviye)</option>
+                            <option value="diamond-ascendant">Diamond → Ascendant (₺750/seviye)</option>
+                            <option value="ascendant-immortal">Ascendant → Immortal (₺1500/seviye)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="current-rank">Mevcut Rütbe</label>
+                        <select id="current-rank" required>
+                            <option value="">Önce hizmet seçin</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="target-rank">Hedef Rütbe</label>
+                        <select id="target-rank" required>
+                            <option value="">Önce hizmet seçin</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="quantity">Seviye Sayısı</label>
+                        <input type="number" id="quantity" min="1" max="20" value="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="notes">Ek Notlar</label>
+                        <textarea id="notes" placeholder="Eklemek istediğiniz bir şey var mı?" rows="3"></textarea>
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="terms" required>
+                        <label for="terms">Kullanım şartlarını ve gizlilik politikasını kabul ediyorum</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Siparişi Onayla</button>
+                </form>
+
+                <div class="order-summary">
+                    <h3>Sipariş Özeti</h3>
+                    <div class="summary-item">
+                        <span>Hizmet:</span>
+                        <span id="summaryService">Seçilmedi</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Seviye Sayısı:</span>
+                        <span id="summaryQuantity">1</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Birim Fiyat:</span>
+                        <span id="summaryPrice">₺0</span>
+                    </div>
+                    <div class="summary-divider"></div>
+                    <div class="summary-item total">
+                        <span>Toplam:</span>
+                        <span id="summaryTotal">₺0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2 class="section-title">Müşteri <span class="highlight">Yorumları</span></h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Harika bir hizmet! 3 günde Gold 1'e çıktım. Kesinlikle tavsiye ederim."</p>
+                    <div class="reviewer">
+                        <div class="avatar">K</div>
+                        <div>
+                            <strong>Kemal B.</strong>
+                            <span>Gold 3 → Platinum 1</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Çok profesyonel bir ekip. Hesabım güvenli bir şekilde yükseldi. Teşekkürler!"</p>
+                    <div class="reviewer">
+                        <div class="avatar">A</div>
+                        <div>
+                            <strong>Ayşe M.</strong>
+                            <span>Silver 2 → Gold 2</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Fiyatlar çok makul ve hizmet mükemmel. Diamond'a çıktım bile!"</p>
+                    <div class="reviewer">
+                        <div class="avatar">M</div>
+                        <div>
+                            <strong>Mehmet K.</strong>
+                            <span>Platinum 2 → Diamond 1</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo">VALORANT<span>BOOST</span></a>
+                    <p>Profesyonel Valorant boost hizmeti. Hesabınızı güvenli bir şekilde yükseltiyoruz.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Hızlı Bağlantılar</h4>
+                    <ul>
+                        <li><a href="#home">Ana Sayfa</a></li>
+                        <li><a href="#services">Hizmetler</a></li>
+                        <li><a href="#order">Sipariş Ver</a></li>
+                        <li><a href="#reviews">Yorumlar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>İletişim</h4>
+                    <ul>
+                        <li>Discord: ValorantBoost#1234</li>
+                        <li>Email: destek@valorantboost.com</li>
+                        <li>Telegram: @valorantboost</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ödeme Yöntemleri</h4>
+                    <div class="payment-methods">
+                        <span class="payment">💳 Kredi Kartı</span>
+                        <span class="payment">🏦 Havale/EFT</span>
+                        <span class="payment">₿ Kripto Para</span>
+                        <span class="payment">📱 Papara</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ValorantBoost. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="paymentModal" class="modal">
+        <div class="modal-content payment-modal">
+            <span class="modal-close">&times;</span>
+            <h3>Ödeme Yöntemi Seçin</h3>
+            
+            <div class="payment-options">
+                <div class="payment-option" data-method="papara">
+                    <div class="payment-icon">📱</div>
+                    <h4>Papara</h4>
+                    <p>Anında transfer</p>
+                </div>
+                <div class="payment-option" data-method="ininal">
+                    <div class="payment-icon">💳</div>
+                    <h4>İninal</h4>
+                    <p>Anında transfer</p>
+                </div>
+                <div class="payment-option" data-method="kredi-karti">
+                    <div class="payment-icon">🏦</div>
+                    <h4>Kredi Kartı</h4>
+                    <p>Güvenli ödeme</p>
+                </div>
+                <div class="payment-option" data-method="kripto">
+                    <div class="payment-icon">₿</div>
+                    <h4>Kripto Para</h4>
+                    <p>Bitcoin / USDT</p>
+                </div>
+                <div class="payment-option" data-method="havale">
+                    <div class="payment-icon">🏧</div>
+                    <h4>Havale / EFT</h4>
+                    <p>Banka transferi</p>
+                </div>
+                <div class="payment-option" data-method="discord">
+                    <div class="payment-icon">🎮</div>
+                    <h4>Discord</h4>
+                    <p>Manuel onay</p>
+                </div>
+            </div>
+
+            <div id="paymentDetails" class="payment-details hidden">
+                <button class="btn-back" id="btnBack">← Geri</button>
+                <div id="paymentContent"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
